@@ -67,36 +67,36 @@ var BTN_GREEN='display:block!important;width:100%!important;padding:14px!importa
 var pid=1;
 function P(n,c,pr,old,img){return{id:pid++,name:n,cat:c,price:pr,old:old,img:img}}
 var products=[
- P('Premium Wool Overcoat - Men Classic','Fashion',7999,11999,'https://cbu01.alicdn.com/img/ibank/O1CN01OkRpDB1QpxSE50hqa_!!2215915102026-0-cib.jpg'),
- P('Elegant Silk Evening Dress - Women','Fashion',5999,8999,'https://ae01.alicdn.com/kf/Sb208085ae73246e7ad8b20579eae5b17o.jpg'),
- P('Classic Premium White Shirt - Slim Fit','Fashion',2999,4499,'https://savilerowco.com/cdn/shop/files/white-stretch-cotton-slim-fit-formal-shirt-single-cuff-1506wht_model-image-2_1200x1200.jpg?v=1754490352'),
- P('Luxury Leather Jacket - Black Premium','Fashion',8999,12999,'https://i.pinimg.com/736x/10/6d/d8/106dd8e3abdf57490a9fdc648e2baafa.jpg'),
- P('Premium Denim Jacket - Everyday Style','Fashion',4499,6499,'https://ditch.la/cdn/shop/files/DSC09118_45.png?v=1762653998&width=533'),
- P('Red Nike Style Sneakers - Running','Shoes',7999,11999,'https://i.pinimg.com/736x/5d/a3/59/5da35951c3039d942fd108e80b926cad.jpg'),
- P('White Premium Sneakers - Everyday Comfort','Shoes',4999,7499,'https://img.joomcdn.net/e210ed82efd756e0cf17411d6cbc56f45366d8d2_1024_1024.jpeg'),
- P('Sport Sneakers - Stylish Lightweight','Shoes',6499,8999,'https://sc04.alicdn.com/kf/Hcf7b85304b5945b09302f4a31fe73df8x.jpg'),
- P('Running Shoes - Premium Comfort','Shoes',5999,8499,'https://cdn.shopify.com/s/files/1/0878/6811/3205/files/cloudmonster_2_3e8234d9-5ec0-4e8d-a5b9-08a681712001.webp?v=1744123312'),
- P('Leather Boots - Brown Ankle Premium','Shoes',6999,9999,'https://i.etsystatic.com/66568596/r/il/e2e136/8281463435/il_340x270.8281463435_3gs7.jpg'),
- P('Luxury Gold Watch - Premium Dial','Watches',6999,9999,'https://ae01.alicdn.com/kf/Hda1a4a28af9d4bd2b66132b6c128fa3bf/Golden-Rectangle-Watches-Men-Top-Brand-Luxury-Mens-Waterproof-Business-Quartz-Wristwatch-Diamond-Date-Clock-Relogio.jpg'),
- P('Classic Gold Watch - Leather Strap','Watches',6499,8999,'https://xplusfashion.com/wp-content/uploads/2026/01/Classic-Gold-Watch-with-Leather-Strap.webp'),
- P('Silver Classic Watch - Stainless Steel','Watches',5499,7999,'https://ae01.alicdn.com/kf/HTB1nVptbBOD3KVjSZFFq6An9pXaz.jpg'),
- P('Men Steel Chronograph Watch - Silver','Watches',7499,10999,'https://damon-west.com/cdn/shop/files/watch.png?v=1773219083&width=823'),
- P('Modern Minimal Watch - Black Dial','Watches',5999,8499,'https://cdn.shopify.com/s/files/1/1454/0340/products/6_72f79571-8632-4627-ac2a-f3705cd63f9d_grande.jpg?v=1571708582'),
- P('Modern Home Chair - Premium Decor','Home',8999,12999,'https://www.clearhalo.com/cdn/shop/files/7885519.jpg?v=1743455173&width=550'),
- P('Luxury Sofa Set - Modern Living Room','Home',45999,59999,'https://wefoi.mindrops.com/_next/image?url=%2FLeather%2520Sofa%2520set%2FChester%2520Leather%2520Sofa%2520Set.jpg&w=1080&q=75'),
- P('Luxury Bedsheet Set - King Size','Home',3999,5999,'https://nimsimtextile.com/wp-content/uploads/2025/02/ChatGPT-Image-Jun-8-2026-11_06_07-AM-2-600x450.png'),
- P('Kitchen Collection - Cooking Set 5 Pcs','Home',4999,7499,'https://cf.shopee.co.th/file/bc32b93662c6a09a1b183646d937851e'),
- P('Home Decor Set - Premium Style','Home',3499,4999,'https://public.cgkit.ru/a7f3b490-e6b8-4d96-a863-cef1db4ae67a__mini.webp'),
- P('Luxury Perfume - Pink Bottle 100ml','Beauty',3999,5999,'https://www.prestige-luxury.ps/storage/app/public/category/2026-02-25-699ed8e610162.webp'),
- P('Premium Perfume - Oud 100ml','Beauty',4499,6499,'https://www.hortenciarosa.com/wp-content/uploads/2025/09/creed-royal-oud.webp'),
- P('Makeup Kit - Beauty Collection 12 Pcs','Beauty',2999,4499,'https://cartuser.kodepixel.com/assets/images/backend/product/featured/6981d418c276c1770116120.png'),
- P('Skin Care Set - Glow 3 Pcs','Beauty',2499,3999,'https://i.pinimg.com/736x/64/6a/34/646a346bf3a5b58da5f18787702bfdde.jpg'),
- P('Makeup Brush Set - Premium 10 Pcs','Beauty',1999,2999,'https://buyaboo.gr/wp-content/uploads/2024/06/fae9b72b-62f3-f6a5-9092-0190065c3de7.jpg'),
- P('Apple iPhone 16 Pro Max - 256GB','Tech',185999,219999,'https://www.xmart.jo/cdn/shop/files/0069294_iphone-16-pro-max.webp?v=1745943304'),
- P('Samsung Galaxy S24 Ultra - 512GB','Tech',165999,189999,'https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s24-ultra-5g-sm-s928-4.jpg'),
- P('Wireless Earbuds Pro - Noise Cancelling','Tech',4999,7999,'https://assets.myntassets.com/f_webp,h_560,q_90,w_420/v1/assets/images/2026/AUGUST/13/uNzhE3TV_cc8cb5312b0a4689aa64901e95d2c532.jpg'),
- P('Wireless Headphones - Premium Sound','Tech',6999,9999,'https://premiumsound.com.au/wp-content/uploads/2026/05/Sennheiser-Momentum-5-black-2.png'),
- P('Smart Watch - Fitness & Calling','Tech',8999,12999,'https://cdn.allware.com/images/4779e0c0-7075-48e7-bad3-05af3492e723?width=750&format=webp')
+ P('Premium Wool Overcoat - Men Classic','Fashion',7999,11999,'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=900&q=80'),
+ P('Elegant Silk Evening Dress - Women','Fashion',5999,8999,'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=900&q=80'),
+ P('Classic Premium White Shirt - Slim Fit','Fashion',2999,4499,'https://images.unsplash.com/photo-1603252109303-2751441dd157?w=900&q=80'),
+ P('Luxury Leather Jacket - Black Premium','Fashion',8999,12999,'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=900&q=80'),
+ P('Premium Denim Jacket - Everyday Style','Fashion',4499,6499,'https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=900&q=80'),
+ P('Red Nike Style Sneakers - Running','Shoes',7999,11999,'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900&q=80'),
+ P('White Premium Sneakers - Everyday Comfort','Shoes',4999,7499,'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=900&q=80'),
+ P('Sport Sneakers - Stylish Lightweight','Shoes',6499,8999,'https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=900&q=80'),
+ P('Running Shoes - Premium Comfort','Shoes',5999,8499,'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=900&q=80'),
+ P('Leather Boots - Brown Ankle Premium','Shoes',6999,9999,'https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=900&q=80'),
+ P('Luxury Gold Watch - Premium Dial','Watches',6999,9999,'https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=900&q=80'),
+ P('Classic Gold Watch - Leather Strap','Watches',6499,8999,'https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=900&q=80'),
+ P('Silver Classic Watch - Stainless Steel','Watches',5499,7999,'https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=900&q=80'),
+ P('Men Steel Chronograph Watch - Silver','Watches',7499,10999,'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=900&q=80'),
+ P('Modern Minimal Watch - Black Dial','Watches',5999,8499,'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=80'),
+ P('Modern Home Chair - Premium Decor','Home',8999,12999,'https://images.unsplash.com/photo-1592078615290-033ee584e267?w=900&q=80'),
+ P('Luxury Sofa Set - Modern Living Room','Home',45999,59999,'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80'),
+ P('Luxury Bedsheet Set - King Size','Home',3999,5999,'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80'),
+ P('Kitchen Collection - Cooking Set 5 Pcs','Home',4999,7499,'https://images.unsplash.com/photo-1584990347449-a2d4c2c6d4e8?w=900&q=80'),
+ P('Home Decor Set - Premium Style','Home',3499,4999,'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80'),
+ P('Luxury Perfume - Pink Bottle 100ml','Beauty',3999,5999,'https://images.unsplash.com/photo-1541643600914-78b084683601?w=900&q=80'),
+ P('Premium Perfume - Oud 100ml','Beauty',4499,6499,'https://images.unsplash.com/photo-1594035910387-fea47794261f?w=900&q=80'),
+ P('Makeup Kit - Beauty Collection 12 Pcs','Beauty',2999,4499,'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=900&q=80'),
+ P('Skin Care Set - Glow 3 Pcs','Beauty',2499,3999,'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=900&q=80'),
+ P('Makeup Brush Set - Premium 10 Pcs','Beauty',1999,2999,'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=900&q=80'),
+ P('Apple iPhone 16 Pro Max - 256GB','Tech',185999,219999,'https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=900&q=80'),
+ P('Samsung Galaxy S24 Ultra - 512GB','Tech',165999,189999,'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=900&q=80'),
+ P('Wireless Earbuds Pro - Noise Cancelling','Tech',4999,7999,'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=900&q=80'),
+ P('Wireless Headphones - Premium Sound','Tech',6999,9999,'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900&q=80'),
+ P('Smart Watch - Fitness & Calling','Tech',8999,12999,'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=900&q=80')
 ];
 var cats=['Fashion','Shoes','Watches','Home','Beauty','Tech'];
 var cart=[]; try{cart=JSON.parse(localStorage.getItem('um_cart')||'[]')}catch(e){cart=[]}
@@ -107,7 +107,7 @@ function openModal(h){$('modalBody').innerHTML=h;$('modal').classList.add('open'
 function closeModal(){$('modal').classList.remove('open')}
 function goHome(){filterCat('All');window.scrollTo(0,0)}
 function renderCats(){var el=$('catGrid'); if(!el)return; var h=''; for(var i=0;i<cats.length;i++){var c=cats[i]; var p=null; for(var j=0;j<products.length;j++){if(products[j].cat===c){p=products[j];break}} h+='<div class="cat-card" onclick="filterCat(\''+c+'\')"><img loading="lazy" src="'+p.img+'"><div><b>'+c+'</b><br><small>5 Products</small></div></div>'} el.innerHTML=h}
-function renderProducts(list){var el=$('productGrid'); if(!el)return; if(!list.length){el.innerHTML='<p>No products found.</p>';return} var h=''; for(var i=0;i<list.length;i++){var p=list[i]; h+='<div class="pc" onclick="openDetail('+p.id+')"><img loading="lazy" src="'+p.img+'" onerror="this.src=\'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=80\'"><div class="info"><small>'+p.cat+'</small><h3>'+esc(p.name)+'</h3><b>Rs. '+p.price.toLocaleString()+'</b> <s>Rs. '+p.old.toLocaleString()+'</s><button style="display:block!important;width:100%!important;padding:10px!important;background:#111!important;color:#fff!important;margin-top:8px" onclick="event.stopPropagation();addToCart('+p.id+')">Add to Cart</button></div></div>'} el.innerHTML=h}
+function renderProducts(list){var el=$('productGrid'); if(!el)return; if(!list.length){el.innerHTML='<p>No products found.</p>';return} var h=''; for(var i=0;i<list.length;i++){var p=list[i]; h+='<div class="pc" onclick="openDetail('+p.id+')"><img loading="lazy" src="'+p.img+'"><div class="info"><small>'+p.cat+'</small><h3>'+esc(p.name)+'</h3><b>Rs. '+p.price.toLocaleString()+'</b> <s>Rs. '+p.old.toLocaleString()+'</s><button style="display:block!important;width:100%!important;padding:10px!important;background:#111!important;color:#fff!important;margin-top:8px" onclick="event.stopPropagation();addToCart('+p.id+')">Add to Cart</button></div></div>'} el.innerHTML=h}
 function filterCat(c,btn){currentCat=c; var b=document.querySelectorAll('nav button'); for(var i=0;i<b.length;i++)b[i].classList.remove('on'); if(btn)btn.classList.add('on'); $('gridTitle').innerText=(c==='All')?'Just For You':c; if(c==='All')renderProducts(products); else{var f=[]; for(var i=0;i<products.length;i++)if(products[i].cat===c)f.push(products[i]); renderProducts(f)} window.scrollTo(0,0)}
 function doSearch(){var q=$('searchInput').value.trim().toLowerCase(); if(!q){if(currentCat==='All')renderProducts(products); else{var f=[]; for(var i=0;i<products.length;i++)if(products[i].cat===currentCat)f.push(products[i]); renderProducts(f)} return} var r=[]; for(var i=0;i<products.length;i++){var p=products[i]; if(p.name.toLowerCase().indexOf(q)>-1||p.cat.toLowerCase().indexOf(q)>-1)r.push(p)} renderProducts(r)}
 function orderOnWhatsApp(id){var p=null; for(var i=0;i<products.length;i++)if(products[i].id===id)p=products[i]; if(!p)return; var msg='Assalam-o-Alaikum Royal Avenue!\nMujhe ye product chahiye:\n'+p.name+'\nPrice: Rs. '+p.price.toLocaleString()+'\nPlease confirm availability.'; window.open('https://wa.me/923341765911?text='+encodeURIComponent(msg),'_blank')}
