@@ -49,62 +49,13 @@ footer a{display:block!important;margin-bottom:8px!important;color:#ddd!importan
 </style>
 </head>
 <body>
-
-<div class="topbar">
-  <span>📍 Vehari • Same Day Delivery • Free over Rs. 5,000</span>
-  <div class="right">
-    <a href="#" onclick="openTrack();return false">Track Order</a><span>•</span>
-    <a href="#" onclick="openInfo('contact');return false">Help</a><span>•</span>
-    <a href="https://wa.me/923341765911" target="_blank">WhatsApp</a>
-  </div>
-</div>
-
-<header>
-  <div class="logo" onclick="goHome()">ROYAL <span>AVENUE</span></div>
-  <input id="searchInput" placeholder="Search products... iPhone, Watch, Shoes" oninput="doSearch()">
-  <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-    <span id="loggedOut"><button style="padding:10px 14px;background:#eee;color:#111" onclick="openAuth('login')">Login</button><button style="padding:10px 14px;background:#c9a227;color:#fff" onclick="openAuth('register')">Sign Up</button></span>
-    <span id="loggedIn"><button style="padding:10px 14px;background:#eee;color:#111" onclick="openDashboard()">👤 My Account</button><button style="padding:10px 14px;background:#eee;color:#111" onclick="logout()">Logout</button></span>
-    <button style="padding:10px 14px;background:#111;color:#fff" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button>
-  </div>
-</header>
-
-<nav style="max-width:1100px;margin:12px auto;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap">
-  <button class="on" onclick="filterCat('All',this)">All</button>
-  <button onclick="filterCat('Fashion',this)">Fashion</button>
-  <button onclick="filterCat('Shoes',this)">Shoes</button>
-  <button onclick="filterCat('Watches',this)">Watches</button>
-  <button onclick="filterCat('Home',this)">Home</button>
-  <button onclick="filterCat('Beauty',this)">Beauty</button>
-  <button onclick="filterCat('Tech',this)">Tech</button>
-</nav>
-
+<div class="topbar"><span>📍 Vehari • Same Day Delivery • Free over Rs. 5,000</span><div class="right"><a href="#" onclick="openTrack();return false">Track Order</a><span>•</span><a href="#" onclick="openInfo('contact');return false">Help</a><span>•</span><a href="https://wa.me/923341765911" target="_blank">WhatsApp</a></div></div>
+<header><div class="logo" onclick="goHome()">ROYAL <span>AVENUE</span></div><input id="searchInput" placeholder="Search products... iPhone, Watch, Shoes" oninput="doSearch()"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span id="loggedOut"><button style="padding:10px 14px;background:#eee;color:#111" onclick="openAuth('login')">Login</button><button style="padding:10px 14px;background:#c9a227;color:#fff" onclick="openAuth('register')">Sign Up</button></span><span id="loggedIn"><button style="padding:10px 14px;background:#eee;color:#111" onclick="openDashboard()">👤 My Account</button><button style="padding:10px 14px;background:#eee;color:#111" onclick="logout()">Logout</button></span><button style="padding:10px 14px;background:#111;color:#fff" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button></div></header>
+<nav style="max-width:1100px;margin:12px auto;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap"><button class="on" onclick="filterCat('All',this)">All</button><button onclick="filterCat('Fashion',this)">Fashion</button><button onclick="filterCat('Shoes',this)">Shoes</button><button onclick="filterCat('Watches',this)">Watches</button><button onclick="filterCat('Home',this)">Home</button><button onclick="filterCat('Beauty',this)">Beauty</button><button onclick="filterCat('Tech',this)">Tech</button></nav>
 <div class="hero"><h1>Premium Shopping in Vehari</h1><p>100% Original Products • COD Available • 7-Day Easy Return</p><button style="padding:12px 20px;background:#c9a227;color:#fff" onclick="filterCat('All')">Shop Now</button> <button style="padding:12px 20px;background:#fff;color:#111" onclick="filterCat('Watches')">Explore Deals</button></div>
-
-<div class="wrap">
-  <h2>Categories</h2>
-  <div id="catGrid" class="cat-grid"></div>
-  <h2 id="gridTitle">Just For You</h2>
-  <div id="productGrid" class="grid"></div>
-  <div class="newsletter">
-    <h3>Join Royal Avenue</h3>
-    <p>Join to receive code <b>ROYAL10 - Rs. 500 OFF</b></p>
-    <input type="email" id="newsEmail" placeholder="Enter your email">
-    <button style="padding:12px 20px;background:#c9a227;color:#fff" onclick="subscribe()">Join</button>
-  </div>
-</div>
-
-<footer>
-  <div class="f">
-    <div><h4>ROYAL AVENUE</h4><p style="color:#ccc;font-size:14px;line-height:1.6">Main Bazaar Road, Vehari<br>Phone: 0334-1765911<br>Email: huzaifatariq017@gmail.com</p></div>
-    <div><h4>Help</h4><a onclick="openInfo('shipping')">Shipping Information</a><a onclick="openInfo('returns')">Returns &amp; Refunds</a><a onclick="openInfo('privacy')">Privacy Policy</a><a onclick="openInfo('terms')">Terms &amp; Conditions</a></div>
-    <div><h4>Business</h4><a onclick="openInfo('sell')">Sell on Royal Avenue</a><a onclick="openInfo('contact')">Contact Us</a><a href="https://wa.me/923341765911" target="_blank">Chat on WhatsApp</a></div>
-  </div>
-  <p style="text-align:center;color:#999;margin-top:16px;font-size:13px">© 2026 Royal Avenue - Vehari. All Rights Reserved.</p>
-</footer>
-
+<div class="wrap"><h2>Categories</h2><div id="catGrid" class="cat-grid"></div><h2 id="gridTitle">Just For You</h2><div id="productGrid" class="grid"></div><div class="newsletter"><h3>Join Royal Avenue</h3><p>Join to receive code <b>ROYAL10 - Rs. 500 OFF</b></p><input type="email" id="newsEmail" placeholder="Enter your email"><button style="padding:12px 20px;background:#c9a227;color:#fff" onclick="subscribe()">Join</button></div></div>
+<footer><div class="f"><div><h4>ROYAL AVENUE</h4><p style="color:#ccc;font-size:14px;line-height:1.6">Main Bazaar Road, Vehari<br>Phone: 0334-1765911<br>Email: huzaifatariq017@gmail.com</p></div><div><h4>Help</h4><a onclick="openInfo('shipping')">Shipping Information</a><a onclick="openInfo('returns')">Returns &amp; Refunds</a><a onclick="openInfo('privacy')">Privacy Policy</a><a onclick="openInfo('terms')">Terms &amp; Conditions</a></div><div><h4>Business</h4><a onclick="openInfo('sell')">Sell on Royal Avenue</a><a onclick="openInfo('contact')">Contact Us</a><a href="https://wa.me/923341765911" target="_blank">Chat on WhatsApp</a></div></div><p style="text-align:center;color:#999;margin-top:16px;font-size:13px">© 2026 Royal Avenue - Vehari. All Rights Reserved.</p></footer>
 <div id="modal" class="modal"><div class="modal-box"><button class="closeBtn" onclick="closeModal()">✕</button><div id="modalBody"></div></div></div>
-
 <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
@@ -113,39 +64,39 @@ var BTN_BLACK='display:block!important;width:100%!important;padding:14px!importa
 var BTN_GOLD='display:block!important;width:100%!important;padding:14px!important;background:#c9a227!important;color:#fff!important;font-weight:700!important;border:none!important;border-radius:8px!important;margin-top:10px!important;cursor:pointer';
 var BTN_GREY='display:inline-block!important;padding:10px 14px!important;background:#eee!important;color:#111!important;font-weight:700!important;border:none!important;border-radius:8px!important;margin:4px 2px!important;cursor:pointer';
 var BTN_GREEN='display:block!important;width:100%!important;padding:14px!important;background:#25D366!important;color:#fff!important;font-weight:700!important;border:none!important;border-radius:8px!important;margin-top:10px!important;cursor:pointer;text-align:center;text-decoration:none';
-var U='?w=900&q=80', U_SMALL='?w=400&q=70', pid=1;
-function P(n,c,pr,old,img){return{id:pid++,name:n,cat:c,price:pr,old:old,img:'https://images.unsplash.com/'+img+U}}
+var pid=1;
+function P(n,c,pr,old,img){return{id:pid++,name:n,cat:c,price:pr,old:old,img:img}}
 var products=[
- P('Premium Wool Overcoat - Men Classic','Fashion',7999,11999,'photo-1591047139829-d91aecb6caea'),
- P('Elegant Silk Evening Dress - Women','Fashion',5999,8999,'photo-1595777457583-95e059d581b8'),
- P('Classic Premium White Shirt - Slim Fit','Fashion',2999,4499,'photo-1603252109303-2751441dd157'),
- P('Luxury Leather Jacket - Black Premium','Fashion',8999,12999,'photo-1551028719-00167b16eac5'),
- P('Premium Denim Jacket - Everyday Style','Fashion',4499,6499,'photo-1543076447-215ad9ba6923'),
- P('Red Nike Style Sneakers - Running','Shoes',7999,11999,'photo-1542291026-7eec264c27ff'),
- P('White Premium Sneakers - Everyday Comfort','Shoes',4999,7499,'photo-1595950653106-6c9ebd614d3a'),
- P('Sport Sneakers - Stylish Lightweight','Shoes',6499,8999,'photo-1560769629-975ec94e6a86'),
- P('Running Shoes - Premium Comfort','Shoes',5999,8499,'photo-1600185365926-3a2ce3cdb9eb'),
- P('Leather Boots - Brown Ankle Premium','Shoes',6999,9999,'photo-1520639888713-7851133b1ed0'),
- P('Luxury Gold Watch - Premium Dial','Watches',6999,9999,'photo-1614164185128-e4ec99c436d7'),
- P('Classic Gold Watch - Leather Strap','Watches',6499,8999,'photo-1522312346375-d1a52e2b99b3'),
- P('Silver Classic Watch - Stainless Steel','Watches',5499,7999,'photo-1434056886845-dac89ffe9b56'),
- P('Men Steel Chronograph Watch - Silver','Watches',7499,10999,'photo-1524592094714-0f0654e20314'),
- P('Modern Minimal Watch - Black Dial','Watches',5999,8499,'photo-1523275335684-37898b6baf30'),
- P('Modern Home Chair - Premium Decor','Home',8999,12999,'photo-1592078615290-033ee584e267'),
- P('Luxury Sofa Set - Modern Living Room','Home',45999,59999,'photo-1555041469-a586c61ea9bc'),
- P('Luxury Bedsheet Set - King Size','Home',3999,5999,'photo-1631049307264-da0ec9d70304'),
- P('Kitchen Collection - Cooking Set 5 Pcs','Home',4999,7499,'photo-1584990347449-a2d4c2c6d4e8'),
- P('Home Decor Set - Premium Style','Home',3499,4999,'photo-1586023492125-27b2c045efd7'),
- P('Luxury Perfume - Pink Bottle 100ml','Beauty',3999,5999,'photo-1541643600914-78b084683601'),
- P('Premium Perfume - Oud 100ml','Beauty',4499,6499,'photo-1594035910387-fea47794261f'),
- P('Makeup Kit - Beauty Collection 12 Pcs','Beauty',2999,4499,'photo-1512496015851-a90fb38ba796'),
- P('Skin Care Set - Glow 3 Pcs','Beauty',2499,3999,'photo-1620916566398-39f1143ab7be'),
- P('Makeup Brush Set - Premium 10 Pcs','Beauty',1999,2999,'photo-1596462502278-27bfdc403348'),
- P('Apple iPhone 16 Pro Max - 256GB','Tech',185999,219999,'photo-1592750475338-74b7b21085ab'),
- P('Samsung Galaxy S24 Ultra - 512GB','Tech',165999,189999,'photo-1610945265064-0e34e5519bbf'),
- P('Wireless Earbuds Pro - Noise Cancelling','Tech',4999,7999,'photo-1590658268037-6bf12165a8df'),
- P('Wireless Headphones - Premium Sound','Tech',6999,9999,'photo-1505740420928-5e560c06d30e'),
- P('Smart Watch - Fitness & Calling','Tech',8999,12999,'photo-1579586337278-3befd40fd17a')
+ P('Premium Wool Overcoat - Men Classic','Fashion',7999,11999,'https://cbu01.alicdn.com/img/ibank/O1CN01OkRpDB1QpxSE50hqa_!!2215915102026-0-cib.jpg'),
+ P('Elegant Silk Evening Dress - Women','Fashion',5999,8999,'https://ae01.alicdn.com/kf/Sb208085ae73246e7ad8b20579eae5b17o.jpg'),
+ P('Classic Premium White Shirt - Slim Fit','Fashion',2999,4499,'https://savilerowco.com/cdn/shop/files/white-stretch-cotton-slim-fit-formal-shirt-single-cuff-1506wht_model-image-2_1200x1200.jpg?v=1754490352'),
+ P('Luxury Leather Jacket - Black Premium','Fashion',8999,12999,'https://i.pinimg.com/736x/10/6d/d8/106dd8e3abdf57490a9fdc648e2baafa.jpg'),
+ P('Premium Denim Jacket - Everyday Style','Fashion',4499,6499,'https://ditch.la/cdn/shop/files/DSC09118_45.png?v=1762653998&width=533'),
+ P('Red Nike Style Sneakers - Running','Shoes',7999,11999,'https://i.pinimg.com/736x/5d/a3/59/5da35951c3039d942fd108e80b926cad.jpg'),
+ P('White Premium Sneakers - Everyday Comfort','Shoes',4999,7499,'https://img.joomcdn.net/e210ed82efd756e0cf17411d6cbc56f45366d8d2_1024_1024.jpeg'),
+ P('Sport Sneakers - Stylish Lightweight','Shoes',6499,8999,'https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=900&q=80'),
+ P('Running Shoes - Premium Comfort','Shoes',5999,8499,'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=900&q=80'),
+ P('Leather Boots - Brown Ankle Premium','Shoes',6999,9999,'https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=900&q=80'),
+ P('Luxury Gold Watch - Premium Dial','Watches',6999,9999,'https://ae01.alicdn.com/kf/Hda1a4a28af9d4bd2b66132b6c128fa3bf/Golden-Rectangle-Watches-Men-Top-Brand-Luxury-Mens-Waterproof-Business-Quartz-Wristwatch-Diamond-Date-Clock-Relogio.jpg'),
+ P('Classic Gold Watch - Leather Strap','Watches',6499,8999,'https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=900&q=80'),
+ P('Silver Classic Watch - Stainless Steel','Watches',5499,7999,'https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=900&q=80'),
+ P('Men Steel Chronograph Watch - Silver','Watches',7499,10999,'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=900&q=80'),
+ P('Modern Minimal Watch - Black Dial','Watches',5999,8499,'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=80'),
+ P('Modern Home Chair - Premium Decor','Home',8999,12999,'https://www.clearhalo.com/cdn/shop/files/7885519.jpg?v=1743455173&width=550'),
+ P('Luxury Sofa Set - Modern Living Room','Home',45999,59999,'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80'),
+ P('Luxury Bedsheet Set - King Size','Home',3999,5999,'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80'),
+ P('Kitchen Collection - Cooking Set 5 Pcs','Home',4999,7499,'https://images.unsplash.com/photo-1584990347449-a2d4c2c6d4e8?w=900&q=80'),
+ P('Home Decor Set - Premium Style','Home',3499,4999,'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80'),
+ P('Luxury Perfume - Pink Bottle 100ml','Beauty',3999,5999,'https://www.prestige-luxury.ps/storage/app/public/category/2026-02-25-699ed8e610162.webp'),
+ P('Premium Perfume - Oud 100ml','Beauty',4499,6499,'https://images.unsplash.com/photo-1594035910387-fea47794261f?w=900&q=80'),
+ P('Makeup Kit - Beauty Collection 12 Pcs','Beauty',2999,4499,'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=900&q=80'),
+ P('Skin Care Set - Glow 3 Pcs','Beauty',2499,3999,'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=900&q=80'),
+ P('Makeup Brush Set - Premium 10 Pcs','Beauty',1999,2999,'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=900&q=80'),
+ P('Apple iPhone 16 Pro Max - 256GB','Tech',185999,219999,'https://www.xmart.jo/cdn/shop/files/0069294_iphone-16-pro-max.webp?v=1745943304'),
+ P('Samsung Galaxy S24 Ultra - 512GB','Tech',165999,189999,'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=900&q=80'),
+ P('Wireless Earbuds Pro - Noise Cancelling','Tech',4999,7999,'https://assets.myntassets.com/f_webp,h_560,q_90,w_420/v1/assets/images/2026/AUGUST/13/uNzhE3TV_cc8cb5312b0a4689aa64901e95d2c532.jpg'),
+ P('Wireless Headphones - Premium Sound','Tech',6999,9999,'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900&q=80'),
+ P('Smart Watch - Fitness & Calling','Tech',8999,12999,'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=900&q=80')
 ];
 var cats=['Fashion','Shoes','Watches','Home','Beauty','Tech'];
 var cart=[]; try{cart=JSON.parse(localStorage.getItem('um_cart')||'[]')}catch(e){cart=[]}
@@ -155,8 +106,8 @@ function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').
 function openModal(h){$('modalBody').innerHTML=h;$('modal').classList.add('open')}
 function closeModal(){$('modal').classList.remove('open')}
 function goHome(){filterCat('All');window.scrollTo(0,0)}
-function renderCats(){var el=$('catGrid'); if(!el)return; var h=''; for(var i=0;i<cats.length;i++){var c=cats[i]; var p=null; for(var j=0;j<products.length;j++){if(products[j].cat===c){p=products[j];break}} var smallImg=p.img.replace(U,U_SMALL); h+='<div class="cat-card" onclick="filterCat(\''+c+'\')"><img loading="lazy" src="'+smallImg+'"><div><b>'+c+'</b><br><small>5 Products</small></div></div>'} el.innerHTML=h}
-function renderProducts(list){var el=$('productGrid'); if(!el)return; if(!list.length){el.innerHTML='<p>No products found.</p>';return} var h=''; for(var i=0;i<list.length;i++){var p=list[i]; h+='<div class="pc" onclick="openDetail('+p.id+')"><img loading="lazy" src="'+p.img+'"><div class="info"><small>'+p.cat+'</small><h3>'+esc(p.name)+'</h3><b>Rs. '+p.price.toLocaleString()+'</b> <s>Rs. '+p.old.toLocaleString()+'</s><button style="display:block!important;width:100%!important;padding:10px!important;background:#111!important;color:#fff!important;margin-top:8px" onclick="event.stopPropagation();addToCart('+p.id+')">Add to Cart</button></div></div>'} el.innerHTML=h}
+function renderCats(){var el=$('catGrid'); if(!el)return; var h=''; for(var i=0;i<cats.length;i++){var c=cats[i]; var p=null; for(var j=0;j<products.length;j++){if(products[j].cat===c){p=products[j];break}} h+='<div class="cat-card" onclick="filterCat(\''+c+'\')"><img loading="lazy" src="'+p.img+'"><div><b>'+c+'</b><br><small>5 Products</small></div></div>'} el.innerHTML=h}
+function renderProducts(list){var el=$('productGrid'); if(!el)return; if(!list.length){el.innerHTML='<p>No products found.</p>';return} var h=''; for(var i=0;i<list.length;i++){var p=list[i]; h+='<div class="pc" onclick="openDetail('+p.id+')"><img loading="lazy" src="'+p.img+'" onerror="this.src=\'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=80\'"><div class="info"><small>'+p.cat+'</small><h3>'+esc(p.name)+'</h3><b>Rs. '+p.price.toLocaleString()+'</b> <s>Rs. '+p.old.toLocaleString()+'</s><button style="display:block!important;width:100%!important;padding:10px!important;background:#111!important;color:#fff!important;margin-top:8px" onclick="event.stopPropagation();addToCart('+p.id+')">Add to Cart</button></div></div>'} el.innerHTML=h}
 function filterCat(c,btn){currentCat=c; var b=document.querySelectorAll('nav button'); for(var i=0;i<b.length;i++)b[i].classList.remove('on'); if(btn)btn.classList.add('on'); $('gridTitle').innerText=(c==='All')?'Just For You':c; if(c==='All')renderProducts(products); else{var f=[]; for(var i=0;i<products.length;i++)if(products[i].cat===c)f.push(products[i]); renderProducts(f)} window.scrollTo(0,0)}
 function doSearch(){var q=$('searchInput').value.trim().toLowerCase(); if(!q){if(currentCat==='All')renderProducts(products); else{var f=[]; for(var i=0;i<products.length;i++)if(products[i].cat===currentCat)f.push(products[i]); renderProducts(f)} return} var r=[]; for(var i=0;i<products.length;i++){var p=products[i]; if(p.name.toLowerCase().indexOf(q)>-1||p.cat.toLowerCase().indexOf(q)>-1)r.push(p)} renderProducts(r)}
 function orderOnWhatsApp(id){var p=null; for(var i=0;i<products.length;i++)if(products[i].id===id)p=products[i]; if(!p)return; var msg='Assalam-o-Alaikum Royal Avenue!\nMujhe ye product chahiye:\n'+p.name+'\nPrice: Rs. '+p.price.toLocaleString()+'\nPlease confirm availability.'; window.open('https://wa.me/923341765911?text='+encodeURIComponent(msg),'_blank')}
@@ -172,13 +123,7 @@ function applyVoucher(){var v=$('voucher').value.trim().toUpperCase(); if(vouche
 var auth=null, db=null;
 try{ firebase.initializeApp({apiKey:"AIzaSyBHTH9L5jF2CMOnrbOQYsKAoe1XYMwlbnQ",authDomain:"royal-avenue-app.firebaseapp.com",projectId:"royal-avenue-app",storageBucket:"royal-avenue-app.firebasestorage.app",messagingSenderId:"240572939688",appId:"1:240572939688:web:cc312668a7379292e0f19d"}); auth=firebase.auth(); db=firebase.firestore(); }catch(e){console.log("Firebase off")}
 function updateAuthUI(logged){ if(logged) document.body.classList.add('logged-in'); else document.body.classList.remove('logged-in'); }
-function openAuth(mode){
-  if(mode==='login'){
-    openModal('<h2>Welcome Back</h2><label>Email</label><input id="aEmail" type="email" placeholder="Enter your email"><label>Password</label><input id="aPass" type="password" placeholder="Enter password"><button style="'+BTN_BLACK+'" onclick="doLogin()">Login</button><p style="margin-top:12px;text-align:center">New? <a onclick="openAuth(\'register\')" style="color:#c9a227;cursor:pointer;font-weight:700">Create Account</a> • <a onclick="forgotPass()" style="cursor:pointer">Forgot Password?</a></p><p style="text-align:center"><a onclick="closeModal();openCheckout()" style="cursor:pointer">Continue as Guest</a></p>');
-  } else {
-    openModal('<h2>Create Account</h2><label>Full Name</label><input id="aName" placeholder="Enter your full name"><label>Phone</label><input id="aPhone" placeholder="03XX-XXXXXXX"><label>Email</label><input id="aEmail" type="email" placeholder="Enter your email"><label>Password</label><input id="aPass" type="password" placeholder="Min 6 characters"><button style="'+BTN_GOLD+'" onclick="doRegister()">Create Account</button><p style="margin-top:12px;text-align:center">Already have an account? <a onclick="openAuth(\'login\')" style="color:#c9a227;cursor:pointer;font-weight:700">Login</a></p>');
-  }
-}
+function openAuth(mode){ if(mode==='login'){ openModal('<h2>Welcome Back</h2><label>Email</label><input id="aEmail" type="email" placeholder="Enter your email"><label>Password</label><input id="aPass" type="password" placeholder="Enter password"><button style="'+BTN_BLACK+'" onclick="doLogin()">Login</button><p style="margin-top:12px;text-align:center">New? <a onclick="openAuth(\'register\')" style="color:#c9a227;cursor:pointer;font-weight:700">Create Account</a> • <a onclick="forgotPass()" style="cursor:pointer">Forgot Password?</a></p><p style="text-align:center"><a onclick="closeModal();openCheckout()" style="cursor:pointer">Continue as Guest</a></p>'); } else { openModal('<h2>Create Account</h2><label>Full Name</label><input id="aName" placeholder="Enter your full name"><label>Phone</label><input id="aPhone" placeholder="03XX-XXXXXXX"><label>Email</label><input id="aEmail" type="email" placeholder="Enter your email"><label>Password</label><input id="aPass" type="password" placeholder="Min 6 characters"><button style="'+BTN_GOLD+'" onclick="doRegister()">Create Account</button><p style="margin-top:12px;text-align:center">Already have an account? <a onclick="openAuth(\'login\')" style="color:#c9a227;cursor:pointer;font-weight:700">Login</a></p>'); } }
 async function doRegister(){var name=$('aName').value.trim(),phone=$('aPhone').value.trim(),email=$('aEmail').value.trim(),pass=$('aPass').value; if(name.length<3)return alert('Enter full name.'); if(!/^03\d{9}$/.test(phone.replace(/[\s-]/g,'')))return alert('Enter valid phone 03XX-XXXXXXX.'); if(pass.length<6)return alert('Password min 6 chars.'); if(!auth)return alert('Firebase load nahi hua. Page refresh karein.'); try{var cred=await auth.createUserWithEmailAndPassword(email,pass); await cred.user.updateProfile({displayName:name}); await db.collection('users').doc(cred.user.uid).set({name:name,phone:phone,email:email,createdAt:new Date()}); alert('Account created! Ab Login karein.'); closeModal(); openAuth('login');}catch(e){alert(e.message)}}
 async function doLogin(){var email=$('aEmail').value.trim(),pass=$('aPass').value; if(!email||!pass)return alert('Email aur Password likhein.'); if(!auth)return alert('Firebase load nahi hua. Page refresh karein.'); try{await auth.signInWithEmailAndPassword(email,pass); alert('Welcome back!'); closeModal();}catch(e){alert(e.message)}}
 async function forgotPass(){var email=prompt('Enter your email:'); if(!email)return; try{await auth.sendPasswordResetEmail(email); alert('Reset link sent.')}catch(e){alert(e.message)}}
