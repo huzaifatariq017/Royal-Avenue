@@ -17,7 +17,10 @@ header input{flex:1;min-width:180px;padding:10px;border:1px solid #ddd;border-ra
 #loggedIn{display:none;gap:8px}
 body.logged-in #loggedOut{display:none!important}
 body.logged-in #loggedIn{display:flex!important}
-nav{display:flex;gap:8px;flex-wrap:wrap}
+/* NAVBAR FIX - 7 categories ek line me */
+nav{display:flex;gap:8px;flex-wrap:nowrap!important;overflow-x:auto!important;white-space:nowrap!important;padding-bottom:6px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:0 0 auto!important;white-space:nowrap!important}
 button{cursor:pointer;font-weight:700;border:none;border-radius:8px}
 nav button{padding:10px 14px;background:#eee;color:#111}
 nav button.on{background:#111!important;color:#fff!important}
@@ -25,8 +28,10 @@ nav button.on{background:#111!important;color:#fff!important}
 .hero h1{font-size:32px}.hero p{margin:10px 0;opacity:.9}
 .wrap{max-width:1100px;margin:auto;padding:16px}
 h2{margin:18px 0 10px}
-.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.cat-card{background:#fff;border-radius:12px;overflow:hidden;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+/* CATEGORIES FIX - 7 categories ek line me scroll */
+.cat-grid{display:flex!important;gap:12px!important;overflow-x:auto!important;flex-wrap:nowrap!important;padding-bottom:8px;scrollbar-width:none}
+.cat-grid::-webkit-scrollbar{display:none}
+.cat-card{min-width:150px!important;flex:0 0 150px!important;background:#fff;border-radius:12px;overflow:hidden;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.05)}
 .cat-card img{width:100%;height:110px;object-fit:cover;display:block}
 .cat-card div{padding:10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
@@ -51,7 +56,7 @@ footer a{display:block!important;margin-bottom:8px!important;color:#ddd!importan
 <body>
 <div class="topbar"><span>📍 Vehari • Same Day Delivery • Free over Rs. 5,000</span><div class="right"><a href="#" onclick="openTrack();return false">Track Order</a><span>•</span><a href="#" onclick="openInfo('contact');return false">Help</a><span>•</span><a href="https://wa.me/923341765911" target="_blank">WhatsApp</a></div></div>
 <header><div class="logo" onclick="goHome()">ROYAL <span>AVENUE</span></div><input id="searchInput" placeholder="Search products... Watch, Shoes, Sports" oninput="doSearch()"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span id="loggedOut"><button style="padding:10px 14px;background:#eee;color:#111" onclick="openAuth('login')">Login</button><button style="padding:10px 14px;background:#c9a227;color:#fff" onclick="openAuth('register')">Sign Up</button></span><span id="loggedIn"><button style="padding:10px 14px;background:#eee;color:#111" onclick="openDashboard()">👤 My Account</button><button style="padding:10px 14px;background:#eee;color:#111" onclick="logout()">Logout</button></span><button style="padding:10px 14px;background:#111;color:#fff" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button></div></header>
-<nav style="max-width:1100px;margin:12px auto;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap"><button class="on" onclick="filterCat('All',this)">All</button><button onclick="filterCat('Men Fashion',this)">Men Fashion</button><button onclick="filterCat('Shoes',this)">Shoes</button><button onclick="filterCat('Watches',this)">Watches</button><button onclick="filterCat('Beauty',this)">Beauty</button><button onclick="filterCat('Audio',this)">Audio</button><button onclick="filterCat('Sports',this)">Sports</button><button onclick="filterCat('Accessories',this)">Accessories</button></nav>
+<nav style="max-width:1100px;margin:12px auto;padding:0 16px"><button class="on" onclick="filterCat('All',this)">All</button><button onclick="filterCat('Men Fashion',this)">Men Fashion</button><button onclick="filterCat('Shoes',this)">Shoes</button><button onclick="filterCat('Watches',this)">Watches</button><button onclick="filterCat('Beauty',this)">Beauty</button><button onclick="filterCat('Audio',this)">Audio</button><button onclick="filterCat('Sports',this)">Sports</button><button onclick="filterCat('Accessories',this)">Accessories</button></nav>
 <div class="hero"><h1>Premium Shopping in Vehari</h1><p>100% Original Products • COD Available • 7-Day Easy Return</p><button style="padding:12px 20px;background:#c9a227;color:#fff" onclick="filterCat('All')">Shop Now</button> <button style="padding:12px 20px;background:#fff;color:#111" onclick="filterCat('Sports')">Sports Deals</button></div>
 <div class="wrap"><h2>Categories</h2><div id="catGrid" class="cat-grid"></div><h2 id="gridTitle">Just For You</h2><div id="productGrid" class="grid"></div><div class="newsletter"><h3>Join Royal Avenue</h3><p>Join to receive code <b>ROYAL10 - Rs. 500 OFF</b></p><input type="email" id="newsEmail" placeholder="Enter your email"><button style="padding:12px 20px;background:#c9a227;color:#fff" onclick="subscribe()">Join</button></div></div>
 <footer><div class="f"><div><h4>ROYAL AVENUE</h4><p style="color:#ccc;font-size:14px;line-height:1.6">Main Bazaar Road, Vehari<br>Phone: 0334-1765911<br>Email: huzaifatariq017@gmail.com</p></div><div><h4>Help</h4><a onclick="openInfo('shipping')">Shipping Information</a><a onclick="openInfo('returns')">Returns &amp; Refunds</a><a onclick="openInfo('privacy')">Privacy Policy</a><a onclick="openInfo('terms')">Terms &amp; Conditions</a></div><div><h4>Business</h4><a onclick="openInfo('sell')">Sell on Royal Avenue</a><a onclick="openInfo('contact')">Contact Us</a><a href="https://wa.me/923341765911" target="_blank">Chat on WhatsApp</a></div></div><p style="text-align:center;color:#999;margin-top:16px;font-size:13px">© 2026 Royal Avenue - Vehari. All Rights Reserved.</p></footer>
@@ -86,11 +91,11 @@ var products=[
  P('Luxury Perfume - Pink Bottle 100ml','Beauty',3999,5999,'https://yassinegrouplb.com/cdn/shop/files/15-grid-pink-bottle.jpg?v=1790932024&width=1600'),
  P('Premium Perfume - Oud 100ml','Beauty',4499,6499,'https://rawnaqoud.com/wp-content/uploads/2026/04/Untitled-design-2026-04-10T102946.356-1.png'),
  P('Makeup Kit - Beauty Collection 12 Pcs','Beauty',2999,4499,'https://i.pinimg.com/originals/cc/e0/59/cce059574e926aee27b2e24ca750064e.jpg'),
- P('Luxury Skin Care Set - Glow Gift Box','Beauty',2499,3999,'https://preview-landing-beauty-store.shardit.app/storage/tenant/019fa14b-84f7-70e3-b04c-5ca22dacd38d/media-asset/images/beauty-store-expandable-05.webp'),
+ P('Luxury Skin Care Set - Glow Gift Box','Beauty',2499,3999,'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=900&q=80'),
  P('Makeup Brush Set - Premium 10 Pcs','Beauty',1999,2999,'https://cashymart.com/cdn/shop/files/Makeup-Brush-Sets-cashymart-38574823538966.jpg?crop=center&height=700&v=1750822041&width=700'),
  P('Wireless Earbuds Pro - Noise Cancelling','Audio',4999,7999,'https://zula.sg/wp-content/uploads/2020/10/viu-contest-airpods-pro.jpg'),
  P('Wireless Headphones - Premium Sound','Audio',6999,9999,'https://r2.gear4music.com/media/81/813029/600/preview.jpg'),
- P('Football - Premium Match Ball','Sports',2499,3499,'https://hr.futbolemotion.com/imagesarticulos/322731/grandes/balon-nike-academy-t90-blanco-1.webp'),
+ P('Football - FIFA World Cup Official Ball','Sports',2499,3499,'https://cf-images.assettype.com/TNIE%2Fimport%2F2022%2F4%2F1%2Foriginal%2FFIFA_World_Cup_2022_Match_Ball.jpg?w=480&auto=format%2Ccompress&fit=max'),
  P('Cricket Bat - English Willow Pro','Sports',5999,8999,'https://www.nzcricketstore.com/cdn/shop/products/dsc-blak-pro-english-willow-bat-319320_1024x1024.jpg?v=1659824692'),
  P('Gym Dumbbell Set - 5 Pairs','Sports',8999,12999,'https://cdn.shopify.com/s/files/1/0497/2206/5062/products/DSC08013-51.jpg'),
  P('Yoga Mat - Premium Non Slip','Sports',1999,2999,'https://www.yoga-supplier.com/wp-content/uploads/2023/11/Bulk-yoga-mats-from-the-manufacturer-unmatched-value-2.jpg'),
