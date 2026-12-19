@@ -11,7 +11,7 @@ body{background:#f7f7f7;color:#111}
 .topbar{background:#111;color:#fff;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
 .topbar a{color:#fff;text-decoration:none}
 .topbar .right{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-header{background:#fff;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+header{background:#fff;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:20;box-shadow:0 2px 10px rgba(0,0,0,.06)}
 .logo{font-size:22px;font-weight:900;cursor:pointer}.logo span{color:#c9a227}
 header input{flex:1;min-width:180px;padding:10px;border:1px solid #ddd;border-radius:20px}
 #loggedOut{display:flex;gap:8px}
@@ -19,11 +19,11 @@ header input{flex:1;min-width:180px;padding:10px;border:1px solid #ddd;border-ra
 body.logged-in #loggedOut{display:none!important}
 body.logged-in #loggedIn{display:flex!important}
 body.auth-check #loggedIn, body.auth-check #loggedOut{visibility:hidden}
-nav{display:flex;gap:8px;flex-wrap:nowrap!important;overflow-x:auto!important;white-space:nowrap!important;padding-bottom:6px;scrollbar-width:none}
+nav{display:flex;gap:8px;flex-wrap:nowrap!important;overflow-x:auto!important;white-space:nowrap!important;padding:10px 16px;background:#f7f7f7;position:sticky!important;top:64px!important;z-index:19!important;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 nav button{flex:0 0 auto!important;white-space:nowrap!important}
 button{cursor:pointer;font-weight:700;border:none;border-radius:8px}
-nav button{padding:10px 14px;background:#eee;color:#111}
+nav button{padding:10px 14px;background:#fff;color:#111;box-shadow:0 1px 4px rgba(0,0,0,.06)}
 nav button.on{background:#111!important;color:#fff!important}
 .hero{background:linear-gradient(rgba(0,0,0,0.60),rgba(0,0,0,0.60)),url('https://www.saifeliteqs.com/_next/image?url=%2Fimages%2Fpic3.png&w=1080&q=75');background-size:cover;background-position:center;color:#fff;padding:70px 20px;text-align:center}
 .hero h1{font-size:32px}.hero p{margin:10px 0;opacity:.9}
@@ -57,13 +57,13 @@ footer a{display:block!important;color:#ddd!important;cursor:pointer;text-decora
 .closeBtn{position:absolute;right:12px;top:8px;font-size:22px;cursor:pointer;background:#eee!important;color:#111!important;padding:6px 12px!important}
 .modal input{display:block!important;width:100%!important;padding:12px!important;margin:6px 0!important;border:1px solid #ddd!important;border-radius:8px!important}
 .modal label{display:block;margin-top:10px;font-weight:700;font-size:13px}
-@media(max-width:600px){.hero h1{font-size:24px}.grid{grid-template-columns:repeat(2,1fr)}.pc img{height:150px}}
+@media(max-width:600px){.hero h1{font-size:24px}.grid{grid-template-columns:repeat(2,1fr)}.pc img{height:150px} nav{top:112px!important}}
 </style>
 </head>
 <body>
 <div class="topbar"><span>📍 Vehari • Same Day Delivery • Free over Rs. 5,000</span><div class="right"><a href="#" onclick="openTrack();return false">Track Order</a><span>•</span><a href="#" onclick="openInfo('contact');return false">Help</a><span>•</span><a href="https://wa.me/923341765911" target="_blank">WhatsApp</a></div></div>
 <header><div class="logo" onclick="goHome()">ROYAL <span>AVENUE</span></div><input id="searchInput" placeholder="Search products... Watch, Shoes, Sports" oninput="doSearch()"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span id="loggedOut"><button style="padding:10px 14px;background:#eee;color:#111" onclick="openAuth('login')">Login</button><button style="padding:10px 14px;background:#c9a227;color:#fff" onclick="openAuth('register')">Sign Up</button></span><span id="loggedIn" style="display:none"><button style="padding:10px 14px;background:#eee;color:#111" onclick="openDashboard()">👤 My Account</button><button style="padding:10px 14px;background:#eee;color:#111" onclick="logout()">Logout</button></span><button style="padding:10px 14px;background:#eee;color:#111" onclick="openWishlist()">❤️ Wishlist (<span id="wishCount">0</span>)</button><button style="padding:10px 14px;background:#111;color:#fff" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button></div></header>
-<nav style="max-width:1100px;margin:12px auto;padding:0 16px"><button class="on" onclick="filterCat('All',this)">All</button><button onclick="filterCat('Men Fashion',this)">Men Fashion</button><button onclick="filterCat('Shoes',this)">Shoes</button><button onclick="filterCat('Watches',this)">Watches</button><button onclick="filterCat('Beauty',this)">Beauty</button><button onclick="filterCat('Audio',this)">Audio</button><button onclick="filterCat('Sports',this)">Sports</button><button onclick="filterCat('Accessories',this)">Accessories</button></nav>
+<nav><button class="on" onclick="filterCat('All',this)">All</button><button onclick="filterCat('Men Fashion',this)">Men Fashion</button><button onclick="filterCat('Shoes',this)">Shoes</button><button onclick="filterCat('Watches',this)">Watches</button><button onclick="filterCat('Beauty',this)">Beauty</button><button onclick="filterCat('Audio',this)">Audio</button><button onclick="filterCat('Sports',this)">Sports</button><button onclick="filterCat('Accessories',this)">Accessories</button></nav>
 <div class="hero"><h1>Where Luxury Meets Vehari</h1><p>Shop Premium Brands • Cash on Delivery • Easy 7-Day Return • Same Day Delivery in Vehari</p><button style="padding:12px 20px;background:#c9a227;color:#fff" onclick="filterCat('All')">Shop Now</button> <button style="padding:12px 20px;background:#fff;color:#111" onclick="filterCat('Sports')">Sports Deals</button></div>
 <div class="wrap"><h2>Shop By Luxury Collection</h2><div id="catGrid" class="cat-grid"></div><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap"><h2 id="gridTitle">Trending Now - Handpicked For You</h2><select id="sortSelect" onchange="doSort()" style="padding:8px;border-radius:8px;border:1px solid #ddd"><option value="featured">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="discount">Biggest Discount</option></select></div><div id="productGrid" class="grid"></div><div class="newsletter"><h3>Join The Royal Club</h3><p>Unlock Exclusive Deals & Get <b>ROYAL10 - Rs. 500 OFF</b> On Your First Order</p><input type="email" id="newsEmail" placeholder="Enter your email"><button style="padding:12px 20px;background:#c9a227;color:#fff" onclick="subscribe()">Join</button></div></div>
 <footer><div class="f"><div><h4>ROYAL AVENUE</h4><p style="color:#ccc;font-size:14px;line-height:1.6">Main Bazaar Road, Vehari<br>Phone: 0334-1765911<br>Email: support@royalavenue.pk</p></div><div><h4>Help</h4><ul><li><a onclick="openInfo('shipping')">Shipping Information</a></li><li><a onclick="openInfo('returns')">Returns &amp; Refunds</a></li><li><a onclick="openInfo('privacy')">Privacy Policy</a></li><li><a onclick="openInfo('terms')">Terms &amp; Conditions</a></li></ul></div><div><h4>Business</h4><ul><li><a onclick="openInfo('sell')">Sell on Royal Avenue</a></li><li><a onclick="openInfo('contact')">Contact Us</a></li><li><a href="https://wa.me/923341765911" target="_blank">Chat on WhatsApp</a></li></ul></div></div><p style="text-align:center;color:#999;margin-top:16px;font-size:13px">© 2026 Royal Avenue - Vehari. All Rights Reserved.</p></footer>
